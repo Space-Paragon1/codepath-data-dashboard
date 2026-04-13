@@ -1,45 +1,44 @@
-# Web Development Project 5 - *Brewery Dashboard*
+# Web Development Project 6 - Brewery Dashboard
 
-Submitted by: **Alex Umeasalugo**
+Submitted by: Alex Umeasalugo
 
-This web app: **A data dashboard that fetches and displays U.S. brewery information from the Open Brewery DB API. Users can browse 200+ breweries, view summary statistics, and filter the list by name/city, brewery type, and state simultaneously.**
+This web app: A data dashboard that fetches and displays U.S. brewery information from the Open Brewery DB API. Users can browse 200+ breweries, filter by name/city, type, and state, view summary statistics, explore two data visualizations, and click into a detail page for any brewery — each with its own unique URL.
 
-Time spent: **2** hours spent in total
+Time spent: **4** hours spent in total
 
 ## Required Features
 
 The following **required** functionality is completed:
 
-- [x] **The site has a dashboard displaying a list of data fetched using an API call**
-  - The dashboard displays 200 breweries fetched from the Open Brewery DB API, one per row
-  - Each row includes the brewery name (with website link), type badge, location (city + state), phone number, and street address
-- [x] **`useEffect` React hook and `async`/`await` are used**
-- [x] **The app dashboard includes at least three summary statistics about the data** 
-  - The app dashboard includes five summary statistics:
-    - *Total number of breweries fetched*
-    - *Number of unique U.S. states covered*
-    - *Most common brewery type (with count)*
-    - *Top state by brewery count*
-    - *Percentage of breweries that have a website*
-- [x] **A search bar allows the user to search for an item in the fetched data**
-  - The search bar filters by brewery name or city
-  - The list of results dynamically updates as the user types into the search bar
-- [x] **An additional filter allows the user to restrict displayed items by specified categories**
-  - A brewery type dropdown filters by type (micro, nano, regional, brewpub, large, etc.)
-  - The dashboard list dynamically updates as the user adjusts the filter
+- [x] **Clicking on an item in the list view displays more details about it**
+  - Clicking on a brewery name in the dashboard navigates to a detail view for that brewery
+  - Detail view includes full address, phone, website, coordinates with a Google Maps link, brewery type description, and DB record ID — none of which appear in the dashboard list
+  - The same sidebar (with stats and filters) is displayed in the detail view as in the dashboard view
+- [x] **Each detail view of an item has a direct, unique URL link to that item's detail view page**
+  - URLs follow the pattern `/brewery/:id` (e.g. `/brewery/madtree-brewing-cincinnati`)
+- [x] **The app includes at least two unique charts developed using the fetched data that tell an interesting story**
+  - **Breweries by Type** — horizontal bar chart showing the count per brewery type, color-coded by category
+  - **Top 10 States** — horizontal bar chart showing which U.S. states have the most breweries
+  - Both charts are incorporated into the dashboard view above the brewery list
+
 
 The following **optional** features are implemented:
 
-- [x] Multiple filters can be applied simultaneously
-- [x] Filters use different input types
-  - Text input (search bar) and dropdown selects (type filter, state filter)
+- [x] The site's customized dashboard contains more content that explains what is interesting about the data
+  - Each detail page includes a brewery type description blurb explaining what that type of brewery means
+  - A "More Breweries in [City]" section on each detail page surfaces related breweries in the same city
+- [x] The site allows users to toggle between different data visualizations
+  - A "Hide Charts / Show Charts" button toggles the chart section on and off
 
+  
 The following **additional** features are implemented:
 
+* [x] Persistent sidebar with stats and filters — shown on both the dashboard and every detail page
+* [x] Multiple filters (search by name/city, brewery type dropdown, state dropdown) can be applied simultaneously
 * [x] Color-coded brewery type badges for quick visual identification
-* [x] Second dropdown filter for U.S. state, applied alongside the type filter and search
 * [x] Live results count showing how many breweries match the current filters
 * [x] Clickable "Visit site ↗" links for breweries that have a website
+* [x] Google Maps link on detail page when latitude/longitude data is available
 * [x] Phone numbers are auto-formatted to `(XXX) XXX-XXXX` format
 * [x] Clear (✕) button to quickly reset the search input
 * [x] Loading spinner and error state handling
@@ -48,7 +47,7 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-<img src='https://imgur.com/a/IjcAeDS' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img src='https://imgur.com/a/DUW8Pyf' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  
@@ -63,7 +62,7 @@ Describe any challenges encountered while building the app.
 
 ## License
 
-    Copyright 2026 Your Name Here
+    Copyright 2026 Alex Umeasalugo
 
     Licensed under the Apache License, Version 2.0 (the "License");
     you may not use this file except in compliance with the License.
